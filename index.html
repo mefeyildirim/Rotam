@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROTAM - Ana Sayfa</title>
+    
+    <link rel="stylesheet" href="index.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+
+    <header class="ust-menu">
+        <div class="kapsayici menu-duzeni">
+            <a href="index.html" class="logo">ROTAM</a>
+            <nav class="navigasyon">
+                <ul>
+                    <li><a href="index.html" class="aktif">Ana Sayfa</a></li>
+                    <li><a href="gezi-ekle.html">Gezi Ekle</a></li>
+                    <li><a href="Profil.html">Profil</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <main class="kapsayici">
+
+
+        <section class="tanitim-kutusu">
+            <h1>Gezilerim ve Keşif Notlarım</h1>
+            <p>ROTAM - Kişisel Seyahat ve Gezi Günlüğü</p>
+        </section>
+
+   
+        <section class="filtre-cubugu">
+            <div class="filtre-sol">
+                <label for="sehir-filtre">Şehre Göre Filtrele:</label>
+                <select id="sehir-filtre">
+                    <option value="hepsi">Tüm Şehirler</option>
+                    <option value="istanbul">İstanbul</option>
+                    <option value="nevsehir">Nevşehir</option>
+                </select>
+            </div>
+            <a href="gezi-ekle.html" class="buton yesil-buton">+ Yeni Gezi Ekle</a>
+        </section>
+
+       
+        <section class="gezi-grid">
+
+   
+            <article class="gezi-karti">
+                <img src="img/istanbul.jpg" alt="İstanbul Boğazı ve Galata Kulesi manzarası" class="kart-resim">
+                <div class="kart-icerik">
+                    <h2>Tarihi Yarımada ve Galata Turu</h2>
+                    <div class="etiket-satiri">
+                        <span class="etiket">İstanbul</span>
+                        <span class="tarih-etiket">15 Mayıs 2026</span>
+                    </div>
+                    <p class="kart-aciklama">Sabah erken saatlerde Sultanahmet Meydanı'nda yürüyüşe başlayıp Mısır Çarşısı üzerinden Galata'ya uzanan harika bir rota.</p>
+                    <div class="kart-butonlar">
+                        <a href="gezi-detay.html" class="buton yesil-buton">Detay</a>
+                        <a href="gezi-düzenle.html" class="buton cerceveli-buton">Düzenle</a>
+                    </div>
+                </div>
+            </article>
+
+            
+            <article class="gezi-karti">
+                <img src="img/kapadokya.jpg" alt="Kapadokya semalarında uçan sıcak hava balonları" class="kart-resim">
+                <div class="kart-icerik">
+                    <h2>Kapadokya Balon ve Vadi Keşfi</h2>
+                    <div class="etiket-satiri">
+                        <span class="etiket">Nevşehir</span>
+                        <span class="tarih-etiket">22 Ağustos 2026</span>
+                    </div>
+                    <p class="kart-aciklama">Gün doğumunda Göreme'de balonları izlemek ve ardından Kızılçukur Vadisi'nde gün batımı yürüyüşü yapmak unutulmazdı.</p>
+                    <div class="kart-butonlar">
+                        <a href="gezi-detay.html" class="buton yesil-buton">Detay</a>
+                        <a href="gezi-düzenle.html" class="buton cerceveli-buton">Düzenle</a>
+                    </div>
+                </div>
+            </article>
+
+        </section>
+
+    </main>
+
+   
+    <footer class="alt-bilgi">
+        <p>2026 ROTAM</p>
+    </footer>
+
+</body>
+</html>

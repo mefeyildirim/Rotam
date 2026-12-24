@@ -1,0 +1,149 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    line-height: 1.6;
+}
+
+.kapsayici {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.ust-menu {
+    background-color: #0d6e58;
+    color: white;
+    padding: 15px 0;
+}
+
+.menu-duzeni {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navigasyon ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navigasyon a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+.navigasyon a:hover,
+.navigasyon a.aktif {
+    background-color: #095241;
+}
+
+.detay-kutu {
+    max-width: 800px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+.ortali-baslik {
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #111111;
+}
+
+.detay-ust-bilgi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.geri-linki {
+    color: #0d6e58;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.etiket {
+    background-color: #e0f2ee;
+    color: #0d6e58;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tarih-bilgisi {
+    font-size: 14px;
+    color: #666666;
+    margin-left: 8px;
+}
+
+.detay-resim {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.detay-bolum {
+    margin-bottom: 20px;
+}
+
+.detay-bolum h2 {
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #0d6e58;
+}
+
+.gezilecek-liste {
+    margin-left: 20px;
+}
+
+.gezilecek-liste li {
+    margin-bottom: 5px;
+}
+
+.alt-bilgi {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .menu-duzeni {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .detay-ust-bilgi {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+}

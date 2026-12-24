@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROTAM - Yeni Gezi Ekle</title>
+    <link rel="stylesheet" href="gezi-ekle.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <header class="ust-menu">
+        <div class="kapsayici menu-duzeni">
+            <a href="index.html" class="logo">ROTAM</a>
+            <nav class="navigasyon">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="gezi-ekle.html" class="aktif">Gezi Ekle</a></li>
+                    <li><a href="Profil.html">Profil</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kapsayici">
+        <section class="form-kutu">
+            <h1 class="ortali-baslik">Yeni Gezi Anısı Ekle</h1>
+
+            <form action="index.html">
+                <div class="form-grup">
+                    <label for="gezi-baslik">Gezi Başlığı</label>
+                    <input type="text" id="gezi-baslik" placeholder="Örn: Tarihi Yarımada Turu" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="gezi-sehir">Şehir</label>
+                    <input type="text" id="gezi-sehir" placeholder="Örn: İstanbul" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="gezi-tarih">Gezi Tarihi</label>
+                    <input type="date" id="gezi-tarih" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="gezi-resim">Yeni Fotoğraf Ekle</label>
+                    <input type="file" id="gezi-resim" accept="image/*">
+                </div>
+
+                <div class="form-grup">
+                    <label for="gezi-yerler">Gezilecek Yerler</label>
+                    <input type="text" id="gezi-yerler" placeholder="Örn: Ayasofya, Mısır Çarşısı, Galata Kulesi">
+                </div>
+
+                <div class="form-grup">
+                    <label for="gezi-notlar">Gezi Notları ve Tavsiyeler</label>
+                    <textarea id="gezi-notlar" rows="4" placeholder="Gezi hakkındaki düşüncelerin ve tavsiyelerin..." required></textarea>
+                </div>
+
+               
+                <div class="ikili-buton-grubu">
+                    <button type="submit" class="buton yesil-buton">Geziyi Kaydet</button>
+                    <a href="index.html" class="buton gri-buton">İptal</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="alt-bilgi">
+        <p>2026 ROTAM</p>
+    </footer>
+
+</body>
+</html>

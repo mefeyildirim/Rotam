@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ROTAM - Geziyi Düzenle</title>
+    <link rel="stylesheet" href="gezi-düzenle.css">
+    <script src="script.js"></script>
+</head>
+<body>
+
+    <header class="ust-menu">
+        <div class="kapsayici menu-duzeni">
+            <a href="index.html" class="logo">ROTAM</a>
+            <nav class="navigasyon">
+                <ul>
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="gezi-ekle.html">Gezi Ekle</a></li>
+                    <li><a href="Profil.html">Profil</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="kapsayici">
+        <section class="form-kutu">
+            <h1 class="ortali-baslik">Gezi Kaydını Düzenle</h1>
+
+            <form action="index.html">
+                <div class="form-grup">
+                    <label for="duzenle-baslik">Gezi Başlığı</label>
+                    <input type="text" id="duzenle-baslik" value="Tarihi Yarımada ve Galata Turu" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="duzenle-sehir">Şehir</label>
+                    <input type="text" id="duzenle-sehir" value="İstanbul" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="duzenle-tarih">Gezi Tarihi</label>
+                    <input type="date" id="duzenle-tarih" value="2026-05-15" required>
+                </div>
+
+                <div class="form-grup">
+                    <label for="duzenle-yerler">Gezilecek Yerler</label>
+                    <input type="text" id="duzenle-yerler" value="Ayasofya, Sultanahmet Meydanı, Mısır Çarşısı, Galata Kulesi">
+                </div>
+
+                <div class="form-grup">
+                    <label for="duzenle-notlar">Gezi Notları ve Tavsiyeler</label>
+                    <textarea id="duzenle-notlar" rows="4" required>Sabah erken saatlerde Sultanahmet Meydanı'nda yürüyüşe başlayıp Mısır Çarşısı üzerinden Galata'ya geçtik. Yürüyüş için mutlaka rahat ayakkabı giyin.</textarea>
+                </div>
+
+                <div class="ikili-buton-grubu">
+                    <button type="submit" class="buton yesil-buton">Değişiklikleri Kaydet</button>
+                    <a href="index.html" class="buton gri-buton">İptal</a>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="alt-bilgi">
+        <p>2026 ROTAM</p>
+    </footer>
+
+</body>
+</html>

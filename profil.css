@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    line-height: 1.6;
+}
+
+.kapsayici {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.ust-menu {
+    background-color: #0d6e58;
+    color: white;
+    padding: 15px 0;
+}
+
+.menu-duzeni {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navigasyon ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navigasyon a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+.navigasyon a:hover,
+.navigasyon a.aktif {
+    background-color: #095241;
+}
+
+.profil-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.beyaz-kutu {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+.beyaz-kutu h2 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #111111;
+}
+
+.beyaz-kutu p {
+    margin-bottom: 12px;
+    color: #444444;
+}
+
+.form-grup {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-grup label {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.form-grup input,
+.form-grup textarea {
+    padding: 9px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.buton {
+    display: inline-block;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    text-align: center;
+}
+
+.yesil-buton {
+    background-color: #0d6e58;
+    color: white;
+}
+
+.yesil-buton:hover {
+    background-color: #095241;
+}
+
+.tam-genislik {
+    width: 100%;
+}
+
+.alt-bilgi {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .menu-duzeni {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .profil-grid {
+        grid-template-columns: 1fr;
+    }
+}

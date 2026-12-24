@@ -1,0 +1,226 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    color: #222222;
+    line-height: 1.6;
+}
+
+.kapsayici {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.ust-menu {
+    background-color: #0d6e58;
+    color: white;
+    padding: 15px 0;
+}
+
+.menu-duzeni {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navigasyon ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navigasyon a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+.navigasyon a:hover,
+.navigasyon a.aktif {
+    background-color: #095241;
+}
+
+.tanitim-kutusu {
+    background-color: #0d6e58;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    margin-top: 20px;
+    border-radius: 8px;
+}
+
+.tanitim-kutusu h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.tanitim-kutusu p {
+    font-size: 16px;
+    color: #d9f2ec;
+}
+
+.filtre-cubugu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 15px 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: 1px solid #dddddd;
+}
+
+.filtre-sol label {
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.filtre-sol select {
+    padding: 7px 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.gezi-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.gezi-karti {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.kart-resim {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.kart-icerik {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.kart-icerik h2 {
+    font-size: 19px;
+    margin-bottom: 8px;
+    color: #111111;
+}
+
+.etiket-satiri {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.etiket {
+    background-color: #e0f2ee;
+    color: #0d6e58;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.tarih-etiket {
+    background-color: #eeeeee;
+    color: #555555;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.kart-aciklama {
+    font-size: 14px;
+    color: #444444;
+    margin-bottom: 15px;
+    flex: 1;
+}
+
+.kart-butonlar {
+    display: flex;
+    gap: 10px;
+}
+
+.kart-butonlar .buton {
+    flex: 1;
+}
+
+.buton {
+    display: inline-block;
+    padding: 9px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.yesil-buton {
+    background-color: #0d6e58;
+    color: white;
+}
+
+.yesil-buton:hover {
+    background-color: #095241;
+}
+
+.cerceveli-buton {
+    background-color: white;
+    color: #0d6e58;
+    border: 1px solid #0d6e58;
+}
+
+.cerceveli-buton:hover {
+    background-color: #e0f2ee;
+}
+
+.alt-bilgi {
+    background-color: #222222;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .menu-duzeni {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .gezi-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .filtre-cubugu {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+    }
+}
